@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions - Tubalcain DFY Partnership</title>
+    <meta name="description" content="Tubalcain DFY Partnership Terms & Conditions and Cancellation Policy. Transparent, fair, and designed for your peace of mind.">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* Blue Brand Colors */
+            --primary-dark: #0a2463;
+            --primary: #1e3a8a;
+            --primary-light: #3b82f6;
+            --accent: #60a5fa;
+            --accent-bright: #93c5fd;
+            
+            /* Text Colors */
+            --text-dark: #1e293b;
+            --text-mid: #475569;
+            --text-light: #64748b;
+            
+            /* Background Colors */
+            --bg-white: #ffffff;
+            --bg-light: #f8fafc;
+            --bg-blue-light: #eff6ff;
+            
+            /* Utility Colors */
+            --border: #e2e8f0;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+            color: var(--text-dark);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 50%, var(--primary-light) 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: pulse 15s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.3; }
+        }
+
+        .header-content {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .header-icon {
+            width: 90px;
+            height: 90px;
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 24px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 42px;
+            margin-bottom: 25px;
+            border: 2px solid rgba(255, 255, 255, 0.25);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 15px;
+            letter-spacing: -0.5px;
+        }
+
+        .header p {
+            font-size: 18px;
+            opacity: 0.9;
+            font-weight: 400;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .last-updated {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 14px;
+            margin-top: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        /* Container */
+        .container {
+            max-width: 900px;
+            margin: -40px auto 80px;
+            padding: 0 20px;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Content Card */
+        .content-card {
+            background: white;
+            border-radius: 24px;
+            padding: 60px;
+            box-shadow: 0 20px 60px rgba(30, 58, 138, 0.08);
+            margin-bottom: 30px;
+        }
+
+        /* Navigation */
+        .nav-tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+            background: var(--bg-light);
+            padding: 8px;
+            border-radius: 16px;
+        }
+
+        .nav-tab {
+            flex: 1;
+            min-width: 150px;
+            padding: 14px 20px;
+            background: transparent;
+            border: 2px solid transparent;
+            border-radius: 12px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 15px;
+            color: var(--text-mid);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .nav-tab:hover {
+            background: rgba(59, 130, 246, 0.05);
+            color: var(--primary);
+        }
+
+        .nav-tab.active {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+        }
+
+        /* Section */
+        .section {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid var(--accent-bright);
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 120px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 100%);
+        }
+
+        .subsection-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 40px 0 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .subsection-title::before {
+            content: '';
+            width: 4px;
+            height: 28px;
+            background: linear-gradient(180deg, var(--primary-light) 0%, var(--accent) 100%);
+            border-radius: 2px;
+        }
+
+        .text {
+            font-size: 16px;
+            line-height: 1.8;
+            color: var(--text-mid);
+            margin-bottom: 20px;
+        }
+
+        .text strong {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        /* Info Boxes */
+        .info-box {
+            background: linear-gradient(135deg, var(--bg-blue-light) 0%, #dbeafe 100%);
+            border-left: 4px solid var(--primary);
+            padding: 28px;
+            border-radius: 16px;
+            margin: 30px 0;
+        }
+
+        .info-box-title {
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .info-box-title::before {
+            content: 'ℹ️';
+            font-size: 22px;
+        }
+
+        .formula-box {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            font-family: 'Courier New', monospace;
+            font-size: 16px;
+            color: var(--primary-dark);
+            border: 2px dashed var(--accent);
+            text-align: center;
+            font-weight: 700;
+            margin-top: 20px;
+            box-shadow: 0 4px 15px rgba(59, 130, 246, 0.08);
+        }
+
+        .formula-note {
+            font-size: 13px;
+            margin-top: 12px;
+            opacity: 0.7;
+            font-family: 'Inter', sans-serif;
+            font-weight: 400;
+        }
+
+        /* Warning Box */
+        .warning-box {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border-left: 4px solid var(--warning);
+            padding: 28px;
+            border-radius: 16px;
+            margin: 30px 0;
+        }
+
+        .warning-box-title {
+            font-weight: 700;
+            color: #92400e;
+            margin-bottom: 15px;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .warning-box-title::before {
+            content: '⚠️';
+            font-size: 22px;
+        }
+
+        /* Success Box */
+        .success-box {
+            background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+            border-left: 4px solid var(--success);
+            padding: 28px;
+            border-radius: 16px;
+            margin: 30px 0;
+        }
+
+        .success-box-title {
+            font-weight: 700;
+            color: #065f46;
+            margin-bottom: 15px;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .success-box-title::before {
+            content: '✅';
+            font-size: 22px;
+        }
+
+        /* Scenarios Grid */
+        .scenarios {
+            display: grid;
+            gap: 25px;
+            margin: 35px 0;
+        }
+
+        .scenario-card {
+            background: white;
+            border: 2px solid var(--border);
+            border-radius: 18px;
+            padding: 30px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .scenario-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary) 0%, var(--accent) 100%);
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+            transform-origin: left;
+        }
+
+        .scenario-card:hover {
+            border-color: var(--primary-light);
+            box-shadow: 0 12px 35px rgba(59, 130, 246, 0.12);
+            transform: translateY(-3px);
+        }
+
+        .scenario-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .scenario-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            border-radius: 12px;
+            font-weight: 700;
+            font-size: 20px;
+            margin-bottom: 18px;
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.25);
+        }
+
+        .scenario-title {
+            font-weight: 700;
+            font-size: 19px;
+            color: var(--primary-dark);
+            margin-bottom: 18px;
+        }
+
+        .scenario-details {
+            font-size: 15px;
+            line-height: 1.9;
+            color: var(--text-mid);
+        }
+
+        .scenario-details strong {
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, rgba(96, 165, 250, 0.15) 0%, rgba(147, 197, 253, 0.1) 100%);
+            padding: 4px 10px;
+            border-radius: 6px;
+            font-weight: 600;
+            color: var(--primary-dark);
+        }
+
+        /* Lists */
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            padding-left: 35px;
+            position: relative;
+            margin-bottom: 14px;
+            line-height: 1.8;
+            color: var(--text-mid);
+        }
+
+        ul li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--primary-light);
+            font-weight: 700;
+            font-size: 20px;
+        }
+
+        ol {
+            padding-left: 25px;
+            margin-bottom: 20px;
+        }
+
+        ol li {
+            margin-bottom: 14px;
+            line-height: 1.8;
+            color: var(--text-mid);
+        }
+
+        ol li::marker {
+            color: var(--primary-light);
+            font-weight: 700;
+        }
+
+        /* Timeline */
+        .timeline {
+            background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+            border-radius: 16px;
+            padding: 30px;
+            margin: 30px 0;
+        }
+
+        .timeline-item {
+            display: flex;
+            align-items: start;
+            gap: 18px;
+            margin-bottom: 20px;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .timeline-icon {
+            width: 38px;
+            height: 38px;
+            background: linear-gradient(135deg, var(--primary-light) 0%, var(--accent) 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            flex-shrink: 0;
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+        }
+
+        .timeline-text {
+            font-size: 15px;
+            color: var(--text-mid);
+            line-height: 1.7;
+            padding-top: 6px;
+        }
+
+        .timeline-text strong {
+            color: var(--primary-dark);
+            font-weight: 600;
+        }
+
+        /* Trust Badge */
+        .trust-badge {
+            background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            margin: 40px 0;
+            border: 2px solid #86efac;
+        }
+
+        .trust-icon {
+            font-size: 56px;
+            margin-bottom: 20px;
+        }
+
+        .trust-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+            font-weight: 600;
+            color: #065f46;
+            line-height: 1.6;
+        }
+
+        /* Contact Box */
+        .contact-box {
+            background: linear-gradient(135deg, #fef9e7 0%, #fef3c7 100%);
+            border-radius: 16px;
+            padding: 30px;
+            margin-top: 35px;
+            border-left: 4px solid var(--warning);
+        }
+
+        .contact-title {
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 15px;
+            font-size: 18px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .contact-title::before {
+            content: '💬';
+            font-size: 22px;
+        }
+
+        .contact-text {
+            color: var(--text-mid);
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .contact-link {
+            color: var(--primary);
+            font-weight: 600;
+            text-decoration: none;
+            border-bottom: 2px solid transparent;
+            transition: border-color 0.3s ease;
+        }
+
+        .contact-link:hover {
+            border-bottom-color: var(--primary);
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .footer-text {
+            opacity: 0.9;
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .footer-link {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            opacity: 0.9;
+            transition: opacity 0.3s ease;
+            font-size: 14px;
+        }
+
+        .footer-link:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
+
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 55px;
+            height: 55px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            box-shadow: 0 6px 25px rgba(59, 130, 246, 0.3);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 35px rgba(59, 130, 246, 0.4);
+        }
+
+        .back-to-top.show {
+            display: flex;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header {
+                padding: 40px 20px;
+            }
+
+            .header h1 {
+                font-size: 32px;
+            }
+
+            .header p {
+                font-size: 16px;
+            }
+
+            .content-card {
+                padding: 35px 25px;
+            }
+
+            .section-title {
+                font-size: 26px;
+            }
+
+            .subsection-title {
+                font-size: 20px;
+            }
+
+            .nav-tabs {
+                flex-direction: column;
+            }
+
+            .nav-tab {
+                width: 100%;
+            }
+
+            .scenario-card {
+                padding: 25px;
+            }
+
+            .back-to-top {
+                bottom: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            .header,
+            .nav-tabs,
+            .back-to-top,
+            .footer {
+                display: none;
+            }
+
+            .container {
+                margin-top: 0;
+            }
+
+            .content-card {
+                box-shadow: none;
+                page-break-inside: avoid;
+            }
+
+            .section {
+                display: block !important;
+                page-break-before: always;
+            }
+
+            .section:first-child {
+                page-break-before: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <div class="header-content">
+            <div class="header-icon">📋</div>
+            <h1>Terms & Conditions</h1>
+            <p>Transparent, fair, and designed for your peace of mind. Everything you need to know about partnering with Tubalcain.</p>
+            <div class="last-updated">Last Updated: February 2026</div>
+        </div>
+    </div>
+
+    <!-- Container -->
+    <div class="container">
+        <div class="content-card">
+            <!-- Navigation Tabs -->
+            <div class="nav-tabs">
+                <button class="nav-tab active" onclick="showSection('cancellation')">Cancellation Policy</button>
+                <button class="nav-tab" onclick="showSection('partnership')">Partnership Terms</button>
+                <button class="nav-tab" onclick="showSection('privacy')">Privacy & Data</button>
+            </div>
+
+            <!-- SECTION 1: CANCELLATION POLICY -->
+            <div id="cancellation" class="section active">
+                <h2 class="section-title">Cancellation Policy</h2>
+
+                <!-- Intro -->
+                <p class="text">
+                    We believe in our system, and we want you to feel confident in your investment. That's why we offer a straightforward, fair cancellation policy with complete transparency about how refunds work.
+                </p>
+
+                <!-- You Can Cancel -->
+                <div class="success-box">
+                    <p class="success-box-title">You Can Cancel Anytime</p>
+                    <ul>
+                        <li>No long-term lock-in contracts</li>
+                        <li>No penalties or hidden fees</li>
+                        <li>Cancel with 7 days' written notice</li>
+                        <li>Simple process via WhatsApp or email</li>
+                    </ul>
+                </div>
+
+                <!-- How Refunds Work -->
+                <h3 class="subsection-title">How Refunds Work</h3>
+                
+                <p class="text">
+                    When you cancel, we calculate your refund based on <strong>unused service weeks</strong> and deduct any applicable setup fees. Here's the exact breakdown:
+                </p>
+
+                <div class="info-box">
+                    <p class="info-box-title">Refund Calculation Formula</p>
+                    <div class="formula-box">
+                        Refund = (Unused Weeks × Weekly Rate) - Setup Fee*
+                        <div class="formula-note">
+                            *Setup fee only deducted if Fast-Track or Standard setup was completed
+                        </div>
+                    </div>
+                </div>
+
+                <div class="warning-box">
+                    <p class="warning-box-title">Important: Understanding "Used" vs "Unused" Weeks</p>
+                    <ul>
+                        <li><strong>Used Week:</strong> Any week where ads have gone live and leads are being delivered (non-refundable)</li>
+                        <li><strong>Unused Week:</strong> Any week where ads have NOT started yet (fully refundable minus setup fee)</li>
+                        <li><strong>Partial Week (Mid-Week):</strong> If you cancel mid-week of Week 1, the ENTIRE Week 1 is non-refundable</li>
+                    </ul>
+                </div>
+
+                <!-- Updated Refund Scenarios -->
+                <h3 class="subsection-title">Refund Scenarios (Updated Policy)</h3>
+
+                <div class="scenarios">
+                    <!-- Scenario 1 -->
+                    <div class="scenario-card">
+                        <div class="scenario-number">1</div>
+                        <div class="scenario-title">Cancel Before Ads Go Live (Setup Phase)</div>
+                        <div class="scenario-details">
+                            <strong>Situation:</strong> You paid for 2 weeks prepaid, but cancel during setup phase before any ads have launched.<br><br>
+                            
+                            <strong>For Fast-Track Partners:</strong><br>
+                            • Setup has started (creative design, targeting, etc.)<br>
+                            • No ads live yet<br>
+                            • <span class="highlight">Refund: Full prepaid amount MINUS setup fee that was waived</span><br><br>
+                            
+                            <strong>For Standard Partners:</strong><br>
+                            • Setup has started<br>
+                            • No ads live yet<br>
+                            • <span class="highlight">Refund: Full prepaid amount MINUS setup fee already paid</span><br><br>
+                            
+                            <strong>Reason:</strong> Setup work was done (design, targeting, account setup), but no leads delivered = refund of service weeks
+                        </div>
+                    </div>
+
+                    <!-- Scenario 2 -->
+                    <div class="scenario-card">
+                        <div class="scenario-number">2</div>
+                        <div class="scenario-title">Cancel Mid-Week of Week 1 (Ads Are Running)</div>
+                        <div class="scenario-details">
+                            <strong>Situation:</strong> You paid for 2 weeks prepaid, ads went live Monday, you cancel on Wednesday of Week 1.<br><br>
+                            
+                            <strong>What Happens:</strong><br>
+                            • Week 1: Ads are running, leads are being delivered<br>
+                            • <span class="highlight">Week 1 = 100% NON-REFUNDABLE (entire week, not prorated)</span><br>
+                            • Week 2: Unused (ads haven't started)<br>
+                            • <span class="highlight">Week 2 = REFUNDABLE minus setup fee that was waived</span><br><br>
+                            
+                            <strong>Refund Calculation:</strong><br>
+                            • Fast-Track: Week 2 amount - Setup fee waived = Your refund<br>
+                            • Standard: Week 2 amount - Setup fee paid = Your refund<br><br>
+                            
+                            <strong>Why Entire Week 1 is Non-Refundable:</strong><br>
+                            Once ads go live and leads start flowing, we've committed the full week's ad budget, management, and infrastructure. Partial week refunds are not available once service has commenced.
+                        </div>
+                    </div>
+
+                    <!-- Scenario 3 -->
+                    <div class="scenario-card">
+                        <div class="scenario-number">3</div>
+                        <div class="scenario-title">Cancel After Week 1 Completes</div>
+                        <div class="scenario-details">
+                            <strong>Situation:</strong> You paid for 2 weeks prepaid, Week 1 completes successfully, you cancel at the start of Week 2 (before Week 2 ads go live).<br><br>
+                            
+                            <strong>What Happens:</strong><br>
+                            • Week 1: Complete (ads ran all 7 days, leads delivered) - Non-refundable<br>
+                            • Week 2: Hasn't started yet - Refundable<br>
+                            • <span class="highlight">Refund: Week 2 amount MINUS setup fee that was waived</span><br><br>
+                            
+                            <strong>Example Calculation (Fast-Track):</strong><br>
+                            • Total Paid: 2 weeks prepaid (let's say ₦140,000)<br>
+                            • Week 1 (₦70,000): Non-refundable (service delivered)<br>
+                            • Week 2 (₦70,000): Refundable<br>
+                            • Setup Fee Waived: ₦30,000<br>
+                            • <span class="highlight">Final Refund: ₦70,000 - ₦30,000 = ₦40,000</span>
+                        </div>
+                    </div>
+
+                    <!-- Scenario 4 -->
+                    <div class="scenario-card">
+                        <div class="scenario-number">4</div>
+                        <div class="scenario-title">Cancel After Week 2 Starts (Mid-Week 2)</div>
+                        <div class="scenario-details">
+                            <strong>Situation:</strong> You paid for 2 weeks prepaid, both weeks' ads have gone live, you cancel Wednesday of Week 2.<br><br>
+                            
+                            <strong>What Happens:</strong><br>
+                            • Week 1: Complete - Non-refundable<br>
+                            • Week 2: Started (ads are running) - <span class="highlight">100% NON-REFUNDABLE</span><br>
+                            • <span class="highlight">Total Refund: ₦0 (No refund)</span><br><br>
+                            
+                            <strong>Reason:</strong> Both service weeks have commenced and ads/leads are being delivered. All prepaid weeks are considered used.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Refund Timeline -->
+                <h3 class="subsection-title">Refund Process & Timeline</h3>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-icon">📝</div>
+                        <div class="timeline-text">
+                            <strong>Step 1: Submit Cancellation Request</strong><br>
+                            Send written cancellation notice via WhatsApp or email to your account manager. Include your business name and reason for cancellation (optional but helpful).
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">🔍</div>
+                        <div class="timeline-text">
+                            <strong>Step 2: Refund Calculation</strong><br>
+                            We review your account and calculate eligible refund based on the scenarios above. You'll receive a breakdown within 24 hours.
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">⏱️</div>
+                        <div class="timeline-text">
+                            <strong>Step 3: Processing</strong><br>
+                            Once approved, refund is processed within 5-7 business days to your original payment method.
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">💰</div>
+                        <div class="timeline-text">
+                            <strong>Step 4: Confirmation</strong><br>
+                            You receive email confirmation with transaction ID and refund details. Your account is marked as cancelled.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Why This Policy Exists -->
+                <h3 class="subsection-title">Why This Policy Exists</h3>
+
+                <p class="text">
+                    We invest heavily in your success from the moment you sign up:
+                </p>
+
+                <ul>
+                    <li><strong>Ad Campaign Setup:</strong> Creative design, copywriting, audience targeting research</li>
+                    <li><strong>Account Setup:</strong> Facebook/Instagram business manager configuration</li>
+                    <li><strong>Infrastructure:</strong> Real-time SMS delivery system, CRM integration, tracking dashboards</li>
+                    <li><strong>Daily Management:</strong> Ad optimization, lead filtering, quality control</li>
+                    <li><strong>Dedicated Support:</strong> Account manager assignment, weekly reporting, consultation calls</li>
+                </ul>
+
+                <p class="text" style="margin-top: 25px;">
+                    Once a service week begins and ads go live, we've committed resources, ad spend, and team time that cannot be recovered. This policy ensures fairness for both sides while giving you the flexibility to cancel when needed.
+                </p>
+
+                <!-- Trust Badge -->
+                <div class="trust-badge">
+                    <div class="trust-icon">🤝</div>
+                    <p class="trust-text">
+                        We hope you never need this policy, but it's here if you do. Our goal is long-term partnerships where you're generating so much revenue, cancellation is the last thing on your mind.
+                    </p>
+                </div>
+
+                <!-- Contact -->
+                <div class="contact-box">
+                    <p class="contact-title">Questions About Cancellation?</p>
+                    <p class="contact-text">
+                        Contact your account manager or email 
+                        <a href="mailto:tubalcain.my@gmail.com" class="contact-link">support@tubalcain.com</a>. 
+                        We're here to help and will work with you to find the best solution.
+                    </p>
+                </div>
+            </div>
+
+            <!-- SECTION 2: PARTNERSHIP TERMS -->
+            <div id="partnership" class="section">
+                <h2 class="section-title">Partnership Terms</h2>
+
+                <h3 class="subsection-title">Service Description</h3>
+                <p class="text">
+                    Tubalcain DFY (Done-For-You) Partnership provides comprehensive solar lead generation and campaign management services for installation professionals in Nigeria. Our service includes:
+                </p>
+
+                <ul>
+                    <li>Complete Facebook/Instagram ad campaign setup and management</li>
+                    <li>Daily monitoring and optimization to maximize ROI</li>
+                    <li>Lead filtering and qualification (only ready-to-install homeowners)</li>
+                    <li>Real-time lead delivery via SMS and email</li>
+                    <li>Weekly performance reports and analytics</li>
+                    <li>Dedicated account manager support</li>
+                </ul>
+
+                <h3 class="subsection-title">Partnership Tiers</h3>
+
+                <div class="info-box">
+                    <p class="info-box-title">Fast-Track Partnership</p>
+                    <ul>
+                        <li>Setup fee waived (normally ₦30,000)</li>
+                        <li>Priority 48-hour launch</li>
+                        <li>Real-time SMS lead delivery</li>
+                        <li>Premium Solar ROI Calculator (₦350,000 value)</li>
+                        <li>ABC Load Calculator (₦150,000 value)</li>
+                        <li>Authority Close Kit (₦250,000 value)</li>
+                        <li>Total bonus value: ₦830,000+</li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <p class="info-box-title">Standard Partnership</p>
+                    <ul>
+                        <li>One-time setup fee applies (₦30,000)</li>
+                        <li>Standard 2-3 week launch timeline</li>
+                        <li>Email lead delivery</li>
+                        <li>Weekly campaign management</li>
+                        <li>Standard reporting and support</li>
+                    </ul>
+                </div>
+
+                <h3 class="subsection-title">Payment Terms</h3>
+                <ul>
+                    <li>Fast-Track: Prepay 2 weeks minimum to qualify for bonuses</li>
+                    <li>Standard: Can be paid weekly or prepaid</li>
+                    <li>All payments processed via bank transfer or Paystack</li>
+                    <li>Ad spend is included in weekly rate (no hidden costs)</li>
+                    <li>Renewal: Auto-renew weekly unless cancelled</li>
+                </ul>
+
+                <h3 class="subsection-title">Territory & Competition</h3>
+                <p class="text">
+                    To ensure quality lead flow and prevent market saturation:
+                </p>
+                <ul>
+                    <li>Maximum 3 partners per city/region</li>
+                    <li>Once territory is full, applications are waitlisted</li>
+                    <li>Exclusive territory protection (no competing partners in your area)</li>
+                    <li>Priority given to early applicants and prepaid partners</li>
+                </ul>
+
+                <h3 class="subsection-title">Lead Quality Guarantee</h3>
+                <p class="text">
+                    We guarantee that all leads meet the following criteria:
+                </p>
+                <ul>
+                    <li>Homeowners only (verified via form questions)</li>
+                    <li>Installation timeline: Within 30-90 days</li>
+                    <li>Minimum energy cost: ₦40,000/month combined (NEPA + fuel)</li>
+                    <li>Safe roof structure for installation</li>
+                    <li>Real phone numbers (verified before delivery)</li>
+                </ul>
+
+                <div class="warning-box">
+                    <p class="warning-box-title">Lead Replacement Policy</p>
+                    <p class="text">
+                        If a lead is demonstrably fake or doesn't meet our quality criteria, we'll replace it. Report bad leads within 48 hours of delivery with evidence (screenshot of conversation, etc.).
+                    </p>
+                </div>
+
+                <h3 class="subsection-title">Your Responsibilities</h3>
+                <p class="text">
+                    As a partner, you agree to:
+                </p>
+                <ol>
+                    <li><strong>Respond Quickly:</strong> Contact leads within 2-3 hours of delivery (real-time SMS makes this easy)</li>
+                    <li><strong>Professional Service:</strong> Provide accurate quotations and honest recommendations</li>
+                    <li><strong>Use Provided Tools:</strong> Utilize ROI Calculator, Load Calculator, and scripts for best results</li>
+                    <li><strong>Report Issues:</strong> Notify us of any lead quality concerns within 48 hours</li>
+                    <li><strong>Maintain Standards:</strong> Uphold professional installation standards to protect our shared reputation</li>
+                </ol>
+
+                <h3 class="subsection-title">Intellectual Property</h3>
+                <p class="text">
+                    All tools, calculators, scripts, and materials provided remain the property of Tubalcain. However:
+                </p>
+                <ul>
+                    <li>Fast-Track partners can keep using ROI Calculator, Load Calculator, and Authority Close Kit even after partnership ends</li>
+                    <li>Cannot resell or redistribute our tools to competitors</li>
+                    <li>Can use with your own clients indefinitely</li>
+                    <li>Branding on tools can be customized with your company details</li>
+                </ul>
+            </div>
+
+            <!-- SECTION 3: PRIVACY & DATA -->
+            <div id="privacy" class="section">
+                <h2 class="section-title">Privacy & Data Protection</h2>
+
+                <h3 class="subsection-title">Data We Collect</h3>
+                <p class="text">
+                    When you partner with Tubalcain, we collect:
+                </p>
+
+                <div class="info-box">
+                    <p class="info-box-title">Partner Information</p>
+                    <ul>
+                        <li>Business name and registration details</li>
+                        <li>Contact information (phone, email, WhatsApp)</li>
+                        <li>Service area/territory</li>
+                        <li>Payment details for billing</li>
+                        <li>Installation capacity and capabilities</li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <p class="info-box-title">Lead/Customer Information</p>
+                    <ul>
+                        <li>Homeowner name and contact details</li>
+                        <li>Property location and type</li>
+                        <li>Energy assessment data</li>
+                        <li>Installation timeline and budget</li>
+                        <li>Communication history</li>
+                    </ul>
+                </div>
+
+                <h3 class="subsection-title">How We Use Data</h3>
+                <ul>
+                    <li><strong>Lead Delivery:</strong> To send qualified homeowners to you via SMS/email</li>
+                    <li><strong>Campaign Optimization:</strong> To improve ad targeting and lead quality</li>
+                    <li><strong>Reporting:</strong> To provide weekly performance analytics</li>
+                    <li><strong>Support:</strong> To help troubleshoot issues and improve service</li>
+                    <li><strong>Billing:</strong> To process payments and manage accounts</li>
+                </ul>
+
+                <h3 class="subsection-title">Data Security</h3>
+                <p class="text">
+                    We take data protection seriously:
+                </p>
+                <ul>
+                    <li>All data encrypted in transit and at rest</li>
+                    <li>Access restricted to authorized team members only</li>
+                    <li>Regular security audits and updates</li>
+                    <li>Compliance with Nigerian Data Protection Regulation (NDPR)</li>
+                    <li>Never sell or share partner/lead data with third parties</li>
+                </ul>
+
+                <h3 class="subsection-title">Your Data Rights</h3>
+                <p class="text">
+                    As a partner, you have the right to:
+                </p>
+                <ul>
+                    <li>Access all data we hold about you</li>
+                    <li>Request corrections to inaccurate information</li>
+                    <li>Request deletion of your data (after partnership ends)</li>
+                    <li>Export your lead data at any time</li>
+                    <li>Opt-out of marketing communications (partnership emails still sent)</li>
+                </ul>
+
+                <h3 class="subsection-title">Lead Data Ownership</h3>
+                <div class="success-box">
+                    <p class="success-box-title">You Own Your Leads</p>
+                    <p class="text">
+                        All leads delivered to you become YOUR clients. We don't retain rights to contact them or redirect them to other installers. Build your business with confidence.
+                    </p>
+                </div>
+
+                <h3 class="subsection-title">Cookies & Tracking</h3>
+                <p class="text">
+                    Our website and tools use cookies for:
+                </p>
+                <ul>
+                    <li>Essential functionality (login, preferences)</li>
+                    <li>Analytics (Google Analytics to improve service)</li>
+                    <li>Ad tracking (Facebook Pixel for campaign optimization)</li>
+                </ul>
+                <p class="text">
+                    You can disable non-essential cookies in your browser settings without affecting core functionality.
+                </p>
+
+                <h3 class="subsection-title">Third-Party Services</h3>
+                <p class="text">
+                    We use trusted third-party services:
+                </p>
+                <ul>
+                    <li><strong>Facebook/Meta:</strong> For ad campaign delivery (subject to Meta's privacy policy)</li>
+                    <li><strong>Google Workspace:</strong> For email and document storage (subject to Google's privacy policy)</li>
+                    <li><strong>Paystack:</strong> For payment processing (subject to Paystack's privacy policy)</li>
+                    <li><strong>Twilio:</strong> For SMS delivery (subject to Twilio's privacy policy)</li>
+                </ul>
+
+                <div class="contact-box">
+                    <p class="contact-title">Privacy Questions?</p>
+                    <p class="contact-text">
+                        For data protection inquiries, contact our Data Protection Officer at 
+                        <a href="mailto:tubalcain.my@gmail.com" class="contact-link">privacy@tubalcain.com</a>
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">⚡ Tubalcain</div>
+            <p class="footer-text">Empowering solar installers across Nigeria with professional lead generation.</p>
+            <p class="footer-text">© 2026 Tubalcain Solar Solutions. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#cancellation" class="footer-link" onclick="showSection('cancellation'); scrollToTop();">Cancellation Policy</a>
+                <a href="#partnership" class="footer-link" onclick="showSection('partnership'); scrollToTop();">Partnership Terms</a>
+                <a href="#privacy" class="footer-link" onclick="showSection('privacy'); scrollToTop();">Privacy & Data</a>
+                <a href="mailto:tubalcain.my@gmail.com" class="footer-link">Contact Support</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+
+    <script>
+        // Tab Navigation
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => section.classList.remove('active'));
+
+            // Show selected section
+            document.getElementById(sectionId).classList.add('active');
+
+            // Update tab buttons
+            const tabs = document.querySelectorAll('.nav-tab');
+            tabs.forEach(tab => tab.classList.remove('active'));
+            event.target.classList.add('active');
+
+            // Update URL hash without scrolling
+            history.pushState(null, null, '#' + sectionId);
+        }
+
+        // Scroll to Top
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Show/Hide Back to Top Button
+        window.addEventListener('scroll', function() {
+            const backToTop = document.getElementById('backToTop');
+            if (window.pageYOffset > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+
+        // Handle URL hash on page load
+        window.addEventListener('DOMContentLoaded', function() {
+            const hash = window.location.hash.substring(1);
+            if (hash && ['cancellation', 'partnership', 'privacy'].includes(hash)) {
+                // Find the tab button for this section
+                const tabs = document.querySelectorAll('.nav-tab');
+                tabs.forEach(tab => {u6});
+            }
+        });
+
+        // Smooth scroll for footer links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
