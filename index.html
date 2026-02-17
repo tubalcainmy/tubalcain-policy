@@ -1013,6 +1013,91 @@
                     <li>Priority given to early applicants and prepaid partners</li>
                 </ul>
 
+                <h3 class="subsection-title">Referral Program</h3>
+                <p class="text">
+                    We're expanding across Nigeria and reward partners who help us grow into new cities. Our referral program is designed to benefit everyone while protecting your territory.
+                </p>
+
+                <div class="info-box">
+                    <p class="info-box-title">How Referral Rewards Work</p>
+                    <p class="text">
+                        When you refer an installer in a <strong>different city</strong> (not competing with you) who signs up for Standard or Fast-Track package:
+                    </p>
+                    <ul>
+                        <li><strong>You receive:</strong> 50% discount on your next weekly invoice (₦35,000 savings)</li>
+                        <li><strong>They receive:</strong> 50% discount on their first week of service (₦35,000 savings)</li>
+                        <li><strong>Both win:</strong> Shared benefit without threatening your lead volume</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <p class="warning-box-title">Important Referral Terms</p>
+                    <ul>
+                        <li><strong>Geographic Restriction:</strong> Referrals must be in a different city than yours (protects your territory and lead quality)</li>
+                        <li><strong>Package Requirement:</strong> Discount only applies when referral signs up for Standard or Fast-Track (not Proof-of-Concept trial)</li>
+                        <li><strong>Why Standard/Fast-Track Only:</strong> Our trial package is already 50% discounted to help installers test the service. Referral rewards apply to full-service commitments only.</li>
+                        <li><strong>One Discount Per Referral:</strong> Not stackable, but you can refer multiple installers for multiple discounts</li>
+                        <li><strong>Verification Required:</strong> Referral must mention your name when signing up</li>
+                    </ul>
+                </div>
+
+                <h3 class="subsection-title">Referral Process</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-icon">1️⃣</div>
+                        <div class="timeline-text">
+                            <strong>Identify Potential Referral</strong><br>
+                            Think of installers you know in OTHER cities (Abuja, Port Harcourt, Ibadan, Benin, Enugu, Kano, etc.) who might benefit from qualified solar leads.
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">2️⃣</div>
+                        <div class="timeline-text">
+                            <strong>Share Their Contact Info</strong><br>
+                            Send us their name, phone, and city via WhatsApp or email. We'll reach out professionally and mention you referred them.
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">3️⃣</div>
+                        <div class="timeline-text">
+                            <strong>They Sign Up for Standard/Fast-Track</strong><br>
+                            Once they complete payment for Standard or Fast-Track package (not trial), the referral reward is triggered.
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon">4️⃣</div>
+                        <div class="timeline-text">
+                            <strong>Both Receive Discounts</strong><br>
+                            You get ₦35,000 off your next invoice. They get ₦35,000 off their first week. Discount applied automatically.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="success-box">
+                    <p class="success-box-title">Multiple Referrals = Multiple Discounts</p>
+                    <p class="text">
+                        Refer 3 installers who all sign up for Standard/Fast-Track? You get ₦35,000 discount for 3 consecutive weeks (essentially a free month of service). No limit on number of referrals.
+                    </p>
+                </div>
+
+                <h3 class="subsection-title">Why Geographic Restriction Exists</h3>
+                <p class="text">
+                    We limit partnerships to 2-3 installers per city to protect lead quality and prevent market saturation. If we worked with 10 installers in Lagos, we'd have to either:
+                </p>
+                <ul>
+                    <li>Split 30-40 leads among 10 people (everyone gets 3-4 leads - not useful)</li>
+                    <li>Run 10X the ad budget (cost becomes unsustainable)</li>
+                </ul>
+                <p class="text">
+                    By requiring referrals to be in <strong>different cities</strong>, we ensure:
+                </p>
+                <ul>
+                    <li>Your lead volume stays protected</li>
+                    <li>No internal competition between our partners</li>
+                    <li>Sustainable growth into new markets</li>
+                    <li>Everyone benefits without threatening existing partnerships</li>
+                </ul>
+
                 <h3 class="subsection-title">Lead Quality Guarantee</h3>
                 <p class="text">
                     We guarantee that all leads meet the following criteria:
@@ -1225,7 +1310,11 @@
             if (hash && ['cancellation', 'partnership', 'privacy'].includes(hash)) {
                 // Find the tab button for this section
                 const tabs = document.querySelectorAll('.nav-tab');
-                tabs.forEach(tab => {u6});
+                tabs.forEach(tab => {
+                    if (tab.getAttribute('onclick').includes(hash)) {
+                        tab.click();
+                    }
+                });
             }
         });
 
